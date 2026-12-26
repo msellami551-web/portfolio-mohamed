@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contactez Mohamed Sellami, étudiant ingénieur en informatique à l'IIT Sfax.">
+<title>Contact | Mohamed Sellami</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">Mohamed Sellami</a>
+<nav aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="experiences.html">Stages</a></li><li><a href="evenements.html">Événements et formations</a></li><li><a href="projets.html">Matières et projets</a></li><li><a href="passions.html">Passions</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="temoignage.html">IIT</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav></header>
+<main class="contact-page">
+  <section class="contact-intro">
+    <p class="contact-kicker">RESTONS EN CONTACT</p>
+    <h1>Parlons de votre projet</h1>
+    <p>Une question, une proposition de collaboration ou simplement envie d'échanger ? N'hésitez pas à m'envoyer un message. Je serai ravi de vous répondre.</p>
+  </section>
+  <div class="contact-layout">
+    <aside class="contact-info" aria-label="Coordonnées">
+      <h2>Mes coordonnées</h2>
+      <p>Vous pouvez me joindre directement par e-mail ou par téléphone.</p>
+      <div class="contact-detail"><span class="contact-icon" aria-hidden="true">✉</span><div><strong>E-mail personnel</strong><a href="mailto:msellami551@gmail.com">msellami551@gmail.com</a></div></div>
+      <div class="contact-detail"><span class="contact-icon" aria-hidden="true">🎓</span><div><strong>E-mail IIT</strong><a href="mailto:sellami.mohamed@iit.ens.tn">sellami.mohamed@iit.ens.tn</a></div></div>
+      <div class="contact-detail"><span class="contact-icon" aria-hidden="true">☎</span><div><strong>Téléphone</strong><a href="tel:+21622174503">+216 22 174 503</a></div></div>
+      <h3>Retrouvez-moi également</h3>
+      <div class="contact-social"><a href="https://www.linkedin.com/in/mohamed-sellami-974030375/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://wa.me/21622174503" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+    </aside>
+    <section class="contact-form-card">
+      <h2>Envoyez-moi un message</h2>
+      <p class="form-note">Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+      <form id="contact" action="#" method="post">
+        <div class="form-row"><label for="nom">Nom complet <span aria-hidden="true">*</span><input type="text" id="nom" name="nom" autocomplete="name" placeholder="Votre nom" required></label>
+        <label for="email">Adresse e-mail <span aria-hidden="true">*</span><input type="email" id="email" name="email" autocomplete="email" placeholder="exemple@email.com" required></label></div>
+        <label for="objet">Objet <span aria-hidden="true">*</span><input type="text" id="objet" name="objet" placeholder="Sujet de votre message" required></label>
+        <label for="msg">Votre message <span aria-hidden="true">*</span><textarea id="msg" name="msg" rows="6" placeholder="Écrivez votre message ici..." required></textarea></label>
+        <button type="submit" class="contact-submit">Envoyer le message <span aria-hidden="true">→</span></button>
+        <p class="form-note form-privacy">En cliquant sur Envoyer, votre application de messagerie s'ouvrira avec le message prérempli. Vous pourrez le vérifier puis l'envoyer.</p>
+        <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer><p>© 2026 Mohamed Sellami, IIT Sfax</p></footer>
+<script src="js/contact.js"></script>
+</body>
+</html>
